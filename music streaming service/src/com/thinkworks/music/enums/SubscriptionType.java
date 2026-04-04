@@ -1,4 +1,6 @@
 package com.thinkworks.music.enums;
 
-public class SubscriptionType {
+public enum SubscriptionType {
+
+    FINAL, PREMIUM, FAMILY, STUDENT;
 }
