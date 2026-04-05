@@ -5,8 +5,9 @@ public class Song {
     private String songID;
     private String title;
     private String album;
+    private Artist artist;
 
-    public Song(String songID, String title, String album) {
+    public Song(String songID, String title, String album, Artist artist) {
         this.songID = songID;
         this.title = title;
         this.album = album;
@@ -36,4 +37,11 @@ public class Song {
         this.album = album;
     }
 
+    public Artist getArtist() {
+        return artist;
+    }
+
+    public void setArtist(Artist artist) {
+        this.artist = artist;
+    }
 }

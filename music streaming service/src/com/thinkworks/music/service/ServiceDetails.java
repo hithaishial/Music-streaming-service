@@ -18,9 +18,21 @@ public class ServiceDetails {
         System.out.println("Artist ID: " + artist.getArtistID());
         System.out.println("Artist name: " + artist.getName());
         System.out.println("Genre: " + artist.getGenre());
-
     }
 
+    public void printSongList(Song[] songs){
+
+        System.out.println("Printing songs list: ");
+        if (songs != null){
+            for (Song song: songs){
+                if (song!= null) {
+                    System.out.println("Song ID: " + song.getSongID() + ", Song title: " + song.getTitle() + ", Song album: " + song.getAlbum());
+                }
+            }
+        }
+        else System.out.println("the value is null, please re enter the value");
+
+    }
     public void printUserDetails(User user){
 
         System.out.println("User ID: " + user.getUserID());

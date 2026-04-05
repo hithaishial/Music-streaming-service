@@ -5,6 +5,7 @@ public class Artist {
     private String artistID;
     private String name;
     private String genre;
+    private Song[] songs;
 
     public Artist(String artistID, String name, String genre) {
         this.artistID = artistID;
@@ -35,6 +36,7 @@ public class Artist {
     public void setGenre(String genre) {
         this.genre = genre;
     }
+
 
 
 }
